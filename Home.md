@@ -22,3 +22,11 @@ A class encompasses Functionality, Input and Output. the Functor Class Design Pr
 I typically create data by value in the root module, and  then pass it to subsequent modules or store it in dependent classes by pointer, to minimize data reallocation/unnecessary memory usage caused by passing by value.
 
 I also avoid passing by reference, because it gets tricky with constructor Member Initialization Lists (i.e. a reference value MUST be initialized in the constructor, whereas a pointer can be declared/passed as NULL).
+
+# Count Lines of Code
+* Hit Ctrl+Shift+F
+* Enable "Use Regular Expressions"
+* Look in "Entire Solution"
+* Search for ^(?([^\r\n])\s)*[^\s+?/]+[^\n]*$
+* Scroll down to bottom of search window
+* Line count indicated by "Matching Lines"
