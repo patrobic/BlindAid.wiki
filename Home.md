@@ -1,6 +1,6 @@
 Welcome to the BlindAid wiki!
 
-**Program Structure Page Here:** <https://github.com/patrobic/BlindAid/wiki/Program-Structure>
+**PROGRAM STRUCTURE PAGE HERE:** <https://github.com/patrobic/BlindAid/wiki/Program-Structure>
 
 Following is an outline I've put together of a few coding guidelines to help you all understand my code and in your own programming.
 
