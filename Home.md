@@ -8,9 +8,11 @@ Following is an outline I've put together of a few coding guidelines to help you
 By far the most important is the SOLID principle (this will make you a better programmer!), available here:
 https://youtu.be/huEEkx5P5Hs
 
-I will leave you to look it up (many articles available online), but here are the five points:
+I will leave you to look it up (many articles available online), but here are the five points (the first one/two are most important!):
 * S — Single responsibility principle
+A class/function must not have/accomplish more than one purpose!
 * O — Open closed principle
+A class's functionality must be closed for modification but open to extension!
 * L — Liskov substitution principle
 * I — Interface segregation principle
 * D — Dependency Inversion principle
