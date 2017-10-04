@@ -22,10 +22,10 @@ A class encompasses Functionality, Input and Output. the Functor Class Design Pr
 * ImageWatch plugin to view CV::Mat
 
 # Configuration Steps/Paths
-Include Files
+**Include Files**
 * C/C++ -> General -> Additional Include Directories: $(ProjectDir)..\..\opencv\include
 * VC++ Directories -> Include Directories: $(ProjectDir)..\..\opencv\include
-Libraries
+**Libraries**
 * -> Library Directories: $(ProjectDir)..\..\opencv\x64\vc14\lib
 * Linker -> General -> Additional Library Directories: $(ProjectDir)..\..\opencv\x64\vc14\lib;
 * -> Input -> Additional Dependencies: opencv_core330d.lib; opencv_highgui330d.lib;opencv_imgcodecs330d.lib; opencv_imgproc330d.lib; opencv_objdetect330d.lib; opencv_features2d330d.lib; opencv_videoio330d.lib
