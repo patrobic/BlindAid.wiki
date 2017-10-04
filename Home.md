@@ -25,6 +25,7 @@ A class encompasses Functionality, Input and Output. the Functor Class Design Pr
 **Include Files**
 * C/C++ -> General -> Additional Include Directories: $(ProjectDir)..\..\opencv\include
 * VC++ Directories -> Include Directories: $(ProjectDir)..\..\opencv\include
+
 **Libraries**
 * -> Library Directories: $(ProjectDir)..\..\opencv\x64\vc14\lib
 * Linker -> General -> Additional Library Directories: $(ProjectDir)..\..\opencv\x64\vc14\lib;
