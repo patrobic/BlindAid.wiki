@@ -1,7 +1,7 @@
 # Basic Module Format
-*Functionality
-*Input
-*Output
+           +---------------+
+Input ---> | Functionality | ---> Output
+           +---------------+
 
 Modules are "modular" obviously, meaning they can be strung together and arranged (one's output becomes another's input), and/or swapped seamlessly as desired without breaking the program.
 ## Typical Use Cases
