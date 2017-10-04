@@ -16,7 +16,13 @@ I will leave you to look it up (many articles available online), but here are th
 * D — Dependency Inversion principle
 
 # Functor Class Design
-A class encompasses Functionality, Input and Output. the Functor Class Design Principle allows creating an object that behaves like a function. By definition it must have an operator()() function, which executes its funcitonality. You provide it input either as parameters, or through an "Input Class" (either through the operator or an Init(...) function). You can also access its internal members as results, or regroup it in a "Result Class".
+A class encompasses Functionality, Input and Output. the Functor Class Design Principle allows creating an object that behaves like a function. By definition it must have an operator()() function, which executes its funcitonality.
+
+You provide it input either as parameters, or through an "Input Class" (either through the operator or an Init(...) function). You can also access its output results either as internal members, or regroup them in a "Result Class".
+* Class FunctorParams { ... }
+* Functor functor;
+* functor(FunctorParams); OR functor.SetParams(FunctorParams);
+* Class FunctorResults = functor.GetResult(); OR Class FunctorResults = functor._results;
 
 # Data Passing/Storage by Pointer
 I typically create data by value in the root module, and  then pass it to subsequent modules or store it in dependent classes by pointer, to minimize data reallocation/unnecessary memory usage caused by passing by value.
