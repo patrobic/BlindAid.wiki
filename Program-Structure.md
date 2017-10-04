@@ -1,10 +1,10 @@
-# Basic Module Format:
+# Basic Module Format
 *Functionality
 *Input
 *Output
 
 Modules are "modular" obviously, meaning they can be strung together and arranged (one's output becomes another's input), and/or swapped seamlessly as desired without breaking the program.
-## Typical Use Cases:
+## Typical Use Cases
 The Capture and Control module can be swapped between Realtime and Simulation versions (derived classes) implementing the same interface and with the same output.
 
 * CaptureSim -> Vision -> ControlSim: for pure software testing/development.
