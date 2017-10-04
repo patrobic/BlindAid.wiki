@@ -21,7 +21,7 @@ A class encompasses Functionality, Input and Output. the Functor Class Design Pr
 * dll storage and post build copy to execution folder.
 * ImageWatch plugin to view CV::Mat
 
-#Configuration Steps/Paths
+# Configuration Steps/Paths
 Include Files
 * C/C++ -> General -> Additional Include Directories: $(ProjectDir)..\..\opencv\include
 * VC++ Directories -> Include Directories: $(ProjectDir)..\..\opencv\include
