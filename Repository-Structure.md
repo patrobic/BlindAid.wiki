@@ -9,11 +9,14 @@ To clone the project, follow these steps.
 
 ## Clone Location
 The project should be cloned into the following folder.
+
     C:\Projects\BlindAid
+
 Because relative paths are used, the project path should not matter. However, unforeseen issues could arise if someone uses absolute paths, so it is safer if we all use the same root path.
 
 ## Repository Structure
-Within this folder, there are the following subfolders. 
+Within this folder, there are the following subfolders.
+
     BlindAid: Visual Studio solution file and one folder per Project.
         BlindAid: Source code for all Modules of the BlindAid Project.
         UnitTest: Classes containing Unit Tests (TEST_CLASS -> TEST_METHOD).
