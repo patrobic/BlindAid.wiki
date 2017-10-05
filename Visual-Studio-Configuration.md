@@ -27,7 +27,7 @@ The following paths must be set to include necessary headers and libraries in th
 ## DLL Copy Post Build Event.
 Libraries are checked at compile time, but DLLs are *loaded at RUNTIME** and must be in the **same folder as the .exe**. Thus, any necessary DLLs must be copied to the build folder (BlindAid\x64\Debug or Release) using Post Build Events.
 
-    Build Events -> Post Build Events -> Command Line: xcopy \y \d [TODO]
+    Build Events -> Post Build Events -> Command Line: xcopy /d /y /s /r "$(ProjectDir)\..\..\Dependencies\opencv\x64\vc14\bin\*.dll" "$(OutDir)"
 
 ## Project Variables (Macros)
 The post build event above uses the following variables that point to locations in the project.
