@@ -1,11 +1,13 @@
 In order to develop and test Arduino code intended to control the glove vibrator motors, the following simulation environment is proposed.
 
-## Multiple environments were considered, with the following issues.
+## Simulation Environments
+Multiple environments were considered, with the following issues.
 * Arduino IDE (https://www.arduino.cc/en/Main/Software): Does not support simulation, only compilation of code and deployment to physical Arduino PCB.
 * Code::Blocks Arduino IDE (http://arduinodev.com/codeblocks/): Does not have Bluetooth library, seems to only support execution on virtual stock Arduino.
 * Proteus (https://www.labcenter.com/downloads/): Not free (hacks easily available here: https://wle.ir/hadi/4-Program/Proteus/P85SP0/P85SP0.rar). **SUPPORTS Bluetooth module simulation**
 
-## Proteus is the ideal simulation environment due to its greater sophistication and maturity (ability to design complete circuits from scratch), and though it is not free it can easily be cracked. The following steps must be taken to make Proteus ready to use.
+## Simulation Platform Selection
+Proteus is the ideal simulation environment due to its greater sophistication and maturity (ability to design complete circuits from scratch), and though it is not free it can easily be cracked. The following steps must be taken to make Proteus ready to use.
 * Arduino Pro Micro Library+Models downloaded here: https://github.com/cyberponk/Arduino-Library-for-Proteus (other models here: https://www.theengineeringprojects.com/2015/12/arduino-library-proteus-simulation.html)
 * Bluetooth HC-05/HC-06 Library downloaded here: https://www.theengineeringprojects.com/2016/03/bluetooth-library-for-proteus.html
 * License key (crack) for version 8.5 downloaded here: https://wle.ir/hadi/4-Program/Proteus/P85SP0/P85SP0.rar
