@@ -20,3 +20,9 @@ The project started and continued in the master branch which is the default bran
 ### Minor
 
 ### Patch
+
+## Changelog
+<http://keepachangelog.com/en/1.0.0/>
+### Releases
+
+### Categories
